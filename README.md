@@ -3,6 +3,7 @@
 An autonomous reconciliation system that compares a bank statement against accounting records, uses an LLM-backed agent to investigate and prioritize discrepancies, then deterministically generates correction proposals that are applied only after a human approves each one.
 
 Built for the Agents for Humans Hackathon (Everyday Agents track).
+[![Try ReconcileAI](https://img.shields.io/badge/🚀%20Try%20ReconcileAI-Live-brightgreen)](https://reconcileai.streamlit.app/)
 
 ## The problem
 
